@@ -33,8 +33,8 @@ jobs:
 
     - name: Commit and push if posted_news.json changed
       run: |
-        git config --global user.name "Ryem"
-        git config --global user.email "167877253+thisisryem@users.noreply.github.com"
+        git config --global user.name "33raze"
+        git config --global user.email "prathamraghav2000@gmail.com"
         git status
         if [[ -n $(git status --porcelain posted_news.json) ]]; then
           git add posted_news.json
