@@ -3,7 +3,7 @@ name: Run AI News Bot
 on:
   schedule:
     # Run every hour
-    - cron: '0 * * * *'
+    - cron: '	*/15 * * * *'  #every 15mins 
   workflow_dispatch: # Allows manual triggering
 
 jobs:
