@@ -65,12 +65,3 @@ To run this bot for free 24/7 without keeping your PC on:
 ## License
 
 This project is licensed under the [GNU GENERAL PUBLIC LICENSE](https://github.com/thisisryem/Crypto-News-Bot/blob/main/LICENSE).
-
-## Author
-
-- [Jabir Ahmad Ryem](https://github.com/thisisryem)
-- [Instagram](https://instagram.com/thisisryem)
-- [Follow me in Github](https://github.com/thisisryem)
-
----
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
