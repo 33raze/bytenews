@@ -32,10 +32,14 @@ POSTED_NEWS_FILE = "posted_news.json"
 
 # RSS Feeds for AI and Technology
 RSS_FEEDS = {
-    'TechCrunch AI': 'https://techcrunch.com/category/artificial-intelligence/feed/',
+    'byteNews': 'https://techcrunch.com/category/artificial-intelligence/feed/',
     'The Verge': 'https://www.theverge.com/rss/index.xml',
     'AI News': 'https://www.artificialintelligence-news.com/feed/',
-    'Wired AI': 'https://www.wired.com/feed/category/ai/latest/rss'
+    'Wired AI': 'https://www.wired.com/feed/category/ai/latest/rss',
+    'CNBC': 'https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114', 
+    'marketwatch' : 'https://feeds.content.dowjones.io/public/rss/mw_topstories',
+    'investing' : 'https://www.investing.com/rss/news.rss',
+    'tv18' : 'https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml'
 }
 
 class AINewsBot:
